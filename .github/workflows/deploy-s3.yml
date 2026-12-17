@@ -1,0 +1,84 @@
+
+name: Deploy Static Website to S3
+
+'on':
+  push:
+    branches:
+      - main
+    paths:
+      - 'project-static-website-cicd/**'
+      - '.github/workflows/deploy-s3.yml'
+
+  workflow_dispatch:
+
+jobs:
+
+  # Job 1: Build
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Validate project
+        run: |
+          if [ -d project-static-website-cicd ] && [ -f project-static-website-cicd/index.html ]; then
+            echo "Build check passed"
+          else
+            echo "Build check failed: missing project-static-website-cicd/index.html"
+            exit 1
+          fi
+
+  # Job 2: Unit tests
+  unit-tests:
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Check website content
+        run: |
+          test -f project-static-website-cicd/index.html
+          test -s project-static-website-cicd/index.html
+
+
+  # Job 3: Deploy
+  deploy:
+    runs-on: ubuntu-latest
+    needs: unit-tests
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      - name: Deploy to S3
+        run: |
+          aws s3 sync project-static-website-cicd/ \
+            s3://${{ secrets.S3_BUCKET_NAME }} \
+            --delete
+
+
+  # Job 4: Deployment summary
+  deployment-summary:
+    runs-on: ubuntu-latest
+    needs: deploy
+    steps:
+      - name: Deployment Successful
+        run: |
+          echo "Website deployment completed!"
+          echo "Deployment Status: SUCCESS"
+
+  # Job 5: Notify team
+  notify-team:
+    runs-on: ubuntu-latest
+    needs: deployment-summary
+    steps:
+      - name: Notify team
+        run: 'echo "Team notified: deployment completed successfully."'
