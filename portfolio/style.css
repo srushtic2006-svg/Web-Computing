@@ -1,0 +1,371 @@
+/* Basic Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+  background-color: #00004d; /* Deep Navy */
+  /* Simple subtle vertical lines like the workstation backdrop */
+  background-image: linear-gradient(90deg, rgba(255,255,255,0.04) 2px, transparent 2px);
+  background-size: 36px 100%;
+}
+
+/* Top Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 14px 30px;
+  background-color: #050824;
+  border-bottom: 4px solid #800000; /* Dark Red */
+  position: sticky;
+  top: 0;
+}
+
+.brand {
+  font-family: 'Silkscreen', monospace;
+  font-size: 16px;
+}
+
+
+/* Mc-style Beveled Buttons */
+.mc-btn {
+  font-family: 'Silkscreen', monospace;
+  font-size: 12px;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #003399; /* Royal Blue */
+  padding: 8px 14px;
+  border: 2px solid #4d79ff;
+  border-bottom: 4px solid #00004d;
+  border-right: 3px solid #00004d;
+}
+
+.mc-btn:hover {
+  background-color: #e60000; /* Bright Red */
+  border-color: #ff6666;
+}
+
+.social-pill {
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #00004d;
+  background-color: #ffffff;
+  padding: 7px 14px;
+  border-radius: 5px;
+}
+
+.social-pill.red {
+  background-color: #e60000;
+  color: #ffffff;
+}
+
+/* Two-Column Page Layout using Flexbox */
+.layout {
+  max-width: 1150px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* Left Sidebar */
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.box {
+  background-color: #050824;
+  border: 2px solid #003399;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  background-color: #e60000;
+  font-family: 'Silkscreen', monospace;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: 2px solid #ffffff;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #6699ff;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.college {
+  color: #cbd5e1;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.sidebar-links {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #003399;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-links a {
+  color: #ffffff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.sidebar-links a:hover {
+  color: #e60000;
+}
+
+/* Sticky Note */
+.sticky-note {
+  background-color: #ffffff;
+  color: #00004d;
+  border-left: 6px solid #e60000;
+  padding: 16px;
+  border-radius: 4px 8px 14px 4px;
+  transform: rotate(-1.5deg);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.sticky-note strong {
+  font-family: 'Silkscreen', monospace;
+  font-size: 12px;
+  color: #800000;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* CGPA Box */
+.box-title {
+  font-family: 'Silkscreen', monospace;
+  font-size: 13px;
+  color: #6699ff;
+  margin-bottom: 10px;
+}
+
+.cgpa-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cgpa-badge {
+  background-color: #800000;
+  border: 1px solid #e60000;
+  padding: 4px 10px;
+  border-radius: 5px;
+}
+
+/* Main Monitor Window */
+.main-monitor {
+  flex: 1;
+  background-color: #050824;
+  border: 5px solid #003399;
+  border-bottom: 14px solid #800000;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.tag {
+  font-family: 'Silkscreen', monospace;
+  font-size: 12px;
+  color: #e60000;
+  margin-bottom: 8px;
+}
+
+.pixel-title {
+  font-family: 'Silkscreen', monospace;
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.bio {
+  color: #d1d5db;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+.section {
+  margin-top: 32px;
+}
+
+.section-label {
+  font-family: 'Silkscreen', monospace;
+  font-size: 13px;
+  color: #93c5fd;
+  margin-bottom: 14px;
+}
+
+/* Simple Clickable Keycaps using <details> */
+.keycap-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.key-item {
+  display: inline-block;
+}
+
+.keycap {
+  list-style: none;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.keycap::-webkit-details-marker {
+  display: none;
+}
+
+.keycap.white {
+  background-color: #ffffff;
+  color: #00004d;
+  border-bottom: 5px solid #94a3b8;
+}
+
+.keycap.royal {
+  background-color: #003399;
+  color: #ffffff;
+  border-bottom: 5px solid #00004d;
+}
+
+.keycap.crimson {
+  background-color: #e60000;
+  color: #ffffff;
+  border-bottom: 5px solid #800000;
+}
+
+.key-item[open] .keycap {
+  outline: 2px solid #ffffff;
+  transform: translateY(2px);
+}
+
+.key-info {
+  margin-top: 10px;
+  background-color: #0a113b;
+  border-left: 4px solid #e60000;
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.5;
+  max-width: 480px;
+}
+
+/* Project Cards */
+.project-row {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 260px;
+  background-color: #0a113b;
+  border: 1px solid #003399;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.card:hover {
+  border-color: #e60000;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.royal-badge {
+  background-color: #003399;
+}
+
+.red-badge {
+  background-color: #800000;
+  border: 1px solid #e60000;
+}
+
+.link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.link:hover {
+  color: #e60000;
+}
+
+.card h4 {
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+
+.card p {
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tags span {
+  font-size: 12px;
+  background-color: #00004d;
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1px solid #003399;
+}
+
+/* Mobile Layout */
+@media (max-width: 820px) {
+  .layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}

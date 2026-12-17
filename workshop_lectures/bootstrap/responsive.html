@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <title>Srushti Chavan</title>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Srushti Chavan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_navbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="main_navbar" class="collapse navbar-collapse">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="bg-light d-flex align-items-center vh-100">
+    <div class="container vh-75">
+      <!-- Added align-items-center so the text and image align vertically with each other -->
+      <div class="row align-items-center">
+        <!-- Left Column: Introduction -->
+        <div class="col-12 col-lg-6">
+          <h5 class="fw-light">Hello, I'm</h5>
+          <h1 class="display-2 fw-light">Srushti Chavan</h1>
+          <h4 class="fw-light">aspiring to be a Software Engineer.</h4>
+          <!-- Buttons -->
+           <div class="mt-4">
+              <a href="/projects" class="btn btn-primary btn-lg bg-black text-white border-black">View More</a>
+              <a href="/contacts" class="btn btn-primary btn-lg bg-black text-white border-black">Contacts</a>
+            </div>
+        </div>
+
+        <!-- Profile Picture -->
+        <div class="col-12 col-lg-6 text-center mt-5 mb-5">
+          <img src="leon.jpeg" alt="Srushti Chavan" class="img-fluid rounded-circle border border border-3 border-black" style="height: 300px; width:300px">
+        </div>
+  </section>
+        <div class="container-fluid p-3">
+            <div class="row">
+              <aside class="col-12 col-lg-3">
+                <div class="bg-white border p-3" style="height: 800px;">
+                  <h3 class="mb-3">Quick Navigation</h3>
+                    <div>
+                      <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Experience</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                      </ul>
+                    </div>
+                </div>
+
+              </aside>
+              <!-- Main Section -->
+               <main class="col-12 col-lg-9">
+                  <section id="about" class="bg-white border border-3 mb-3 rounded p-4">
+                    <h5 class="mb-5">About Me</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dignissimos sed excepturi tenetur corporis vitae, corrupti magnam mollitia consectetur, maxime perspiciatis. Id ab, reprehenderit laborum quibusdam repellendus sequi illo hic.</p>
+                  </section>
+                  <section id="about" class="bg-white border border-3 mb-3 rounded p-4">
+                    <h5 class="mb-5">Skills</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dignissimos sed excepturi tenetur corporis vitae, corrupti magnam mollitia consectetur, maxime perspiciatis. Id ab, reprehenderit laborum quibusdam repellendus sequi illo hic.</p>
+                  </section>
+                  <div id="projectsCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                    <!-- Added 'active' to the first item so it displays -->
+    <div class="carousel-item active">
+      <img src="leon.jpeg" class="d-block w-10 rounded-5" style="height:600px; width:1300px;" alt="Project 1">
+    </div>
+    <div class="carousel-item">
+      <img src="nanami_1.webp" class="d-block w-10 rounded-5" style="height:600px;" alt="Project 2">
+    </div>
+  </div>
+
+  <!-- Optional: Previous & Next Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+                  </section>
+                  <section id="about" class="bg-white border border-3 mb-3 rounded p-4">
+                    <h5 class="mb-5">Experience</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda dignissimos sed excepturi tenetur corporis vitae, corrupti magnam mollitia consectetur, maxime perspiciatis. Id ab, reprehenderit laborum quibusdam repellendus sequi illo hic.</p>
+                  </section>
+                </main>
+                <!-- Footer -->
+                 <footer class="col-12 bg-black text-white text-center p-3 mt-3">
+                  <div class="roe g-2">
+                    <p class="mb-1">Official Page Srushti Chavan</p>
+                  </div>
+                 </footer>
+            </div>
+        </div>
+      </div>
+    </div>
+</body>
+</html>

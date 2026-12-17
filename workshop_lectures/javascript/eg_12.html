@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button id="btn">click</button>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati eveniet atque nisi tempore cum mollitia temporibus sed modi est iusto nobis dolores laborum, distinctio dignissimos suscipit optio inventore, debitis dolor!</p>
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque quasi ipsam, adipisci rem eius quia. Voluptate dignissimos distinctio dolores. Quia unde nulla nihil veritatis sequi sunt error enim dolorem molestias.</p>
+  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quod ipsa aperiam laborum, nostrum vitae vel atque! Laborum nisi, eos perferendis suscipit, dolores, modi adipisci laudantium voluptates ipsa omnis odio ullam?</p>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse aliquid inventore voluptates! Numquam odio totam, illo quis iste culpa atque dolorem, harum tempore recusandae explicabo consequuntur soluta repellendus accusamus maiores.</p>
+
+  <script>
+    let btn=document.getElementById("btn");
+    btn.addEventListener("click", function(){
+      let paras=document.querySelectorAll("p");
+      let last_para=paras[paras.length-1]
+      last_para.remove();
+    })
+  </script>
+</body>
+</html>

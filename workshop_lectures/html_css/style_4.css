@@ -1,0 +1,48 @@
+#head{
+  text-align: center;
+  background-color: bisque;
+}
+
+#parax{
+  background-color: rgb(4, 51, 93);
+
+}
+
+#p1{
+  background-color: beige;
+
+}
+
+#p2 {
+  background-color: bisque;
+}
+
+#p3 {
+  background-color: aliceblue;
+}
+
+#p4 {
+  background-color: blanchedalmond;
+}
+
+.odd{
+  margin:5px;
+  color:rgb(17, 144, 255)
+}
+
+.even{
+  margin:18px;
+  color: navy;
+}
+
+div>p:nth-child(1){
+  background-color:blue;
+}
+
+h3#text1{
+  font-family:'Times New Roman', Times, serif;
+  border:5px solid black;
+}
+div.class1{
+  color:blue;
+}

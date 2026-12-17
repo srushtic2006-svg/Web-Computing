@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srushti Chavan | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Silkscreen&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <div class="brand">SC.DEV // WORKSPACE</div>
+    <nav class="nav-links">
+      <a href="#about" class="mc-btn">About</a>
+      <a href="#skills" class="mc-btn">Skills</a>
+      <a href="#projects" class="mc-btn">Projects</a>
+      <a href="#academics" class="mc-btn">CGPA</a>
+    </nav>
+    <div class="social-nav">
+      <a href="https://github.com/srushtic2006" target="_blank" class="social-pill">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/srushti-chavan-638985420?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-pill red">LinkedIn ↗</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="box">
+        <div class="avatar">SC</div>
+        <h2>Srushti Chavan</h2>
+        <p class="subtitle">3rd Year IT Engineering</p>
+        <p class="college">Saraswati College of Engineering</p>
+        <div class="sidebar-links">
+          <a href="https://github.com/srushtic2006" target="_blank">github.com/srushtic2006</a>
+          <a href="https://www.linkedin.com/in/srushti-chavan-638985420?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">LinkedIn Profile ↗</a>
+        </div>
+      </div>
+
+      <!-- Sticky Note -->
+      <div class="sticky-note">
+        <strong>// Quick Note</strong>
+        <p>Focused on backend systems, cloud automation, and building clean interfaces.</p>
+      </div>
+
+      <!-- Overall CGPA -->
+      <div class="box" id="academics">
+        <h3 class="box-title">Academic Score</h3>
+        <div class="cgpa-row">
+          <span>Overall CGPA</span>
+          <strong class="cgpa-badge">8.50 / 10</strong>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Monitor Section -->
+    <main class="main-monitor">
+      <section id="about">
+        <p class="tag">● SYSTEM READY</p>
+        <h1 class="pixel-title">Hello, World.<br>I'm Srushti.</h1>
+        <p class="bio">
+          Third-year IT student exploring the intersection of data, applied AI/ML, and cloud automation.
+        </p>
+      </section>
+
+      <!-- Clickable Keycap Skills using simple HTML <details> -->
+      <section id="skills" class="section">
+        <h3 class="section-label">TECH STACK // CLICK A KEYCAP</h3>
+        <div class="keycap-list">
+          <details class="key-item" open>
+            <summary class="keycap royal">Python</summary>
+            <p class="key-info">Primary language for AI/ML classification pipelines and Scikit-learn modeling. Used extensively for data preprocessing and backend automation.</p>
+          </details>
+
+          <details class="key-item">
+            <summary class="keycap crimson">Java</summary>
+            <p class="key-info">Object-oriented language used for building structured enterprise backends with Spring Boot and modular MVC architecture.</p>
+          </details>
+
+          <details class="key-item">
+            <summary class="keycap white">HTML5</summary>
+            <p class="key-info">Semantic markup foundation for accessible, well-structured web interfaces and clean responsive layouts.</p>
+          </details>
+
+          <details class="key-item">
+            <summary class="keycap royal">CSS3</summary>
+            <p class="key-info">Modern layout styling with Flexbox, smooth hover transitions, and clean high-contrast UI design.</p>
+          </details>
+
+          <details class="key-item">
+            <summary class="keycap white">JavaScript</summary>
+            <p class="key-info">Client-side scripting for dynamic user interactions and connecting web frontends with backend APIs.</p>
+          </details>
+
+          <details class="key-item">
+            <summary class="keycap crimson">Git</summary>
+            <p class="key-info">Distributed version control for branching, repository management, and triggering automated CI/CD pipelines.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <h3 class="section-label">SELECTED WORK</h3>
+        <div class="project-row">
+          <article class="card">
+            <div class="card-top">
+              <span class="badge royal-badge">DevOps & Cloud</span>
+              <a href="https://github.com/srushtic2006" target="_blank" class="link">GitHub ↗</a>
+            </div>
+            <h4>Spring PetClinic CI/CD Pipeline</h4>
+            <p>End-to-end automated delivery pipeline for Spring Boot PetClinic featuring containerization, IaC provisioning, and cluster orchestration.</p>
+            <div class="tags">
+              <span>Jenkins</span><span>Docker</span><span>Terraform</span><span>Ansible</span><span>Kubernetes</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="badge red-badge">AI / Machine Learning</span>
+              <a href="https://github.com/srushtic2006" target="_blank" class="link">GitHub ↗</a>
+            </div>
+            <h4>AIML Cancer Identifier (SVM)</h4>
+            <p>Diagnostic machine learning classifier built using Support Vector Machine (SVM) hyperplane optimization to distinguish benign and malignant tumors.</p>
+            <div class="tags">
+              <span>Python</span><span>SVM Theorem</span><span>Scikit-learn</span><span>HTML/CSS</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>

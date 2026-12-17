@@ -1,0 +1,30 @@
+#text1{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  border-top: 30px dashed rgb(71, 4, 137);
+  border-bottom:25px double rgb(216, 36, 60);
+  border-left:80px dotted yellow;
+  border-right:80px dotted yellow;
+}
+
+#text2 {
+  font-family: 'Times New Roman', Times, serif;
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-color: black;
+  text-decoration-thickness: 2px; 
+}
+
+#text3{
+  font-family: Coral Pixels;
+  font-size: 70px;
+  border:10px dashed rgb(10, 44, 178);
+
+
+}
+h1{
+  border-style:dotted;
+  border-color: brown;
+  border-width: 20px;
+  font-family: Bitcount Single Ink;
+  text-align: center;
+}

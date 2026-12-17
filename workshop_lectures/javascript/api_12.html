@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random User Generator</title>
+</head>
+<body>
+  <h1>Random User Generator</h1>
+  <button id="btn">Get Random User</button>
+  <div id="user_details">
+    <p>User details will appear here</p>
+  </div>
+
+  <script>
+    let btn = document.getElementById("btn");
+    let user_details = document.getElementById("user_details");
+
+    btn.addEventListener("click", function() {
+      fetch("https://randomuser.me/api")
+        .then(function(response) {
+          return response.json();
+        })
+        .then(function(response_json) {
+          let user = response_json.results[0];
+
+          // Extract name, email, and location
+          let full_name = `${user.name.title} ${user.name.first} ${user.name.last}`;
+          let email = user.email;
+          let location = `${user.location.city}, ${user.location.state}, ${user.location.country}`;
+
+          // Display inside the div
+          user_details.innerHTML = `
+            <p><strong>Name:</strong> ${full_name}</p>
+            <p><strong>Email:</strong> ${email}</p>
+            <p><strong>Location:</strong> ${location}</p>
+          `;
+        })
+        .catch(function(error) {
+          user_details.innerHTML = `<p>Failed to load user details.</p>`;
+          console.error(error);
+        });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+[
+  {
+    "currency": "USD",
+    "rate": "INR 92.08"
+  },
+  {
+    "currency": "GBP",
+    "rate": "INR 118.08"
+  },
+  {
+    "currency": "SGD",
+    "rate": "INR 70.75"
+  },
+  {
+    "currency": "AED",
+    "rate": "INR 25.07"
+  },
+  {
+    "currency": "JPY",
+    "rate": "INR 0.57"
+  }
+]
