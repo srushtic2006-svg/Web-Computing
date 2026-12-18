@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include("../partials/head", { title: "Login - Todo App" }) %>
+<body>
+  <nav class="navbar navbar-expand navbar-dark bg-dark mb-4">
+    <div class="container">
+      <a class="navbar-brand" href="/">Todo App</a>
+      <div class="d-flex">
+        <% if (user) { %>
+        <span class="navbar-text text-white me-3">Hi, <%= user.fullName %></span>
+        <a class="btn btn-outline-light btn-sm" href="/logout">Logout</a>
+        <% } else { %>
+        <a class="btn btn-outline-light btn-sm me-2" href="/login">Login</a>
+        <a class="btn btn-light btn-sm" href="/register">Register</a>
+        <% } %>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h1 class="h4 mb-3">Login</h1>
+
+            <% if (registered) { %>
+            <div class="alert alert-success">
+              Account created! Please login below.
+            </div>
+            <% } %>
+
+            <% if (errors && errors.length > 0) { %>
+            <div class="alert alert-danger">
+              <ul class="mb-0">
+                <% errors.forEach(function (message) { %>
+                <li><%= message %></li>
+                <% }) %>
+              </ul>
+            </div>
+            <% } %>
+
+            <form action="/login" method="POST" novalidate>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  name="email"
+                  value="<%= formData.email || '' %>"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  id="password"
+                  name="password"
+                  required
+                />
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100">Login</button>
+            </form>
+
+            <p class="text-center mt-3 mb-0">
+              Don't have an account? <a href="/register">Register here</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
