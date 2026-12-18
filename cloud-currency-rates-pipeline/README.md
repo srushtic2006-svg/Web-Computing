@@ -19,7 +19,7 @@ A serverless ETL (Extract, Transform, Load) pipeline built on AWS that fetches l
 ### Step 1: Configure IAM Execution Role Permissions
 Attach `AmazonS3FullAccess`, `AmazonSNSFullAccess`, `AWSLambda_FullAccess`, `AWSLambdaBasicExecutionRole`, and the custom inline `iam` policy to the Lambda execution role (`currency-rates-etl-role-37s6x4pp`) so the function can write to S3 and publish to SNS.
 
-![IAM Role Permissions](screenshots/03-iam-permissions.jpeg)
+![IAM Role Permissions](screenshots/iam_permission.jpeg)
 
 ---
 
