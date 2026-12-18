@@ -46,25 +46,3 @@ web_computing/
 > *Reference workshop repository:* [dp-aptx/workshop-web-and-cloud-computing](https://github.com/dp-aptx/workshop-web-and-cloud-computing)
 
 ---
-
-## 📸 Proof of Execution & Screenshots
-
-*Proof of cloud console configurations, pipeline executions, and deployed applications:*
-
-| Component | Description | Proof |
-| :--- | :--- | :--- |
-| **AWS Lambda & S3** | Currency Rates ETL output stored in S3 | *(Add screenshot link here)* |
-| **GitHub Actions CI/CD** | Successful automated static site deployment | *(Add screenshot link here)* |
-| **AWS EC2 ToDo App** | Live Express.js + MS SQL Server deployment | *(Add screenshot link here)* |
-
----
-
-## ⚡ Quick Git Workflow
-
-To keep this repository updated with new labs and projects:
-
-```bash
-git add .
-git commit -m "Describe your changes here"
-git push
-```
