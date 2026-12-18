@@ -7,7 +7,9 @@ console.log(firstname.toUpperCase());  // Output: SRUSHTI
 // Updating an array element by index
 let cities = ["Mumbai", "Pune", "Nashik"];
 cities[2] = "Nagpur";
-console.log(cities);                   // Output: [ 'Mumbai', 'Pune', 'Nagpur' ]
+console.log(cities);                  
+
+// Output: [ 'Mumbai', 'Pune', 'Nagpur' ]
 
 
 let name="Srushti"
