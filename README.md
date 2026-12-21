@@ -8,7 +8,6 @@ A unified repository documenting my hands-on coursework, practical labs, UI buil
 
 ```text
 web_computing/
-├── .github/workflows/           # GitHub Actions CI/CD workflow (deploy-s3.yml)
 ├── workshop_lectures/           # Core lectures and hands-on practice
 │   ├── html_css/                # Semantic HTML, forms, CSS styling & responsive layouts
 │   ├── bootstrap/               # Bootstrap 5 grids, components & templates
