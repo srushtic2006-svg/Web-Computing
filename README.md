@@ -8,6 +8,10 @@ A unified repository documenting my hands-on coursework, practical labs, UI buil
 
 ```text
 web_computing/
+├── project-static-website-cicd/ # Automated S3 static website deployment via GitHub Actions
+├── cloud-currency-rates/        # Serverless AWS Lambda & S3 micro-ETL pipeline
+├── portfolio/                   # Self-paced personal portfolio/profile landing page
+├── practical_labs/              # Practical Labs on java , sql and aws
 ├── workshop_lectures/           # Core lectures and hands-on practice
 │   ├── html_css/                # Semantic HTML, forms, CSS styling & responsive layouts
 │   ├── bootstrap/               # Bootstrap 5 grids, components & templates
@@ -15,8 +19,6 @@ web_computing/
 │   ├── ms_sql/                  # Microsoft SQL Server DDL/DML/DQL & TodoAppDB
 │   ├── withgit/                 # Git branching, commits & merge conflict exercises
 │   └── withoutgit/              # Version history comparison exercises
-├── cloud-currency-rates/        # Serverless AWS Lambda & S3 micro-ETL pipeline
-├── project-static-website-cicd/ # Automated S3 static website deployment via GitHub Actions
 ├── portfolio/                   # Self-paced personal portfolio/profile landing page
 └── README.md
 ```
